@@ -2,54 +2,42 @@ LODPOST – Online Writing & Publishing Platform
 
 Project Overview
 
-LODPOST is an online writing and publishing platform built with Laravel. It provides writers with tools to publish articles, manage content, engage readers, and participate in platform monetization opportunities.
+LODPOST is a Laravel-based online publishing platform designed to help writers publish articles, manage content, track performance, and earn money online.
 
-I have been involved in maintaining, improving, and extending the platform with practical features designed to improve the experience for writers, readers, and administrators.
+I have worked on developing, maintaining, improving, and troubleshooting the platform, including its backend functionality and user experience.
 
-Core Features
+Key Features
 
-- User registration and account management.
-- Article publishing and content management.
-- Writer dashboards and analytics.
-- Article engagement and interaction features.
-- Email notifications and weekly reading updates.
-- Donation functionality.
-- Premium article functionality.
-- User monetization features.
-- Administrative management tools.
-- Responsive website interface.
+- Article publishing and management
+- User dashboards and analytics
+- Writer monetization features
+- User notifications and email systems
+- Premium article functionality
+- Donation system
+- Admin management dashboard
+- Responsive website interface
+- Search and content discovery improvements
 
 Technology Stack
 
 - PHP
-- Laravel 11
+- Laravel
 - MySQL
 - HTML5
-- CSS
+- CSS3
 - JavaScript
-- Laravel Blade
+- Bootstrap
 
-Development and Maintenance
+Project Screenshots
 
-Areas of ongoing development include:
+Screenshots showcasing the platform's interface, dashboards, and functionality will be displayed here.
 
-- Improving application functionality.
-- Troubleshooting and fixing bugs.
-- Database and backend improvements.
-- Developing new user-facing features.
-- Improving email delivery workflows.
-- Enhancing website usability and performance.
+Live Project
 
-Project Type
-
-Online publishing platform / Web application.
+Website: https://lodpost.com
 
 Developer
 
 PewTech
 
-GitHub: https://github.com/PewTech
-
----
-
-This repository documents the project and its features. It does not contain the private production source code or confidential platform information.
+PHP & Laravel Web Application Developer
